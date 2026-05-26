@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariane Security Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="vault-container">
+        <div class="progress-bar">
+            <div id="step1" class="step active">1</div>
+            <div id="step2" class="step">2</div>
+            <div id="step3" class="step">3</div>
+        </div>
+
+        <h1 id="main-title">Coffre-Fort de Ariane</h1>
+
+        <div id="level1" class="level">
+            <p class="instruction">Prouve que tu es la vraie .<br>Quel est le mot qui ouvre mon cœur ? (Indice: Ton prénom...)</p>
+            <input type="text" id="input-date" placeholder="6 lettres" maxlength="6">
+            <button onclick="checkLevel1()">Valider Verrou 1</button>
+        </div>
+
+        <div id="level2" class="level hidden">
+            <p class="instruction">Question de connexion :<br>  selon qui a écrit en premier ! (Indice: "Arnold" Ou "Ariane")</p>
+            <input type="text" id="input-secret" placeholder="Ta réponse ici...">
+            <button onclick="checkLevel2()">Valider Verrou 2</button>
+        </div>
+
+        <div id="level3" class="level hidden">
+            <p class="instruction">Dernière étape :<br>Quel mot définit notre futur ? (Indice: A...)</p>
+            <input type="text" id="input-future" placeholder="5 lettres...">
+            <button onclick="checkLevel3()">Ouvrir le Coffre</button>
+        </div>
+
+        <div id="reward" class="hidden">
+            <h2 class="happy-bday">The most special person in my life!</h2>
+            <div class="message-box">
+                <p id="final-text"></p>
+            </div>
+            <p class="footer-love">You mean a-lot to me ❤️</p>
+            <h1>👑 ARIANE</h1>
+        </div>
+    </div>
+
+    <div id="rain-container"></div>
+    <audio id="bday-music" src="aus.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
